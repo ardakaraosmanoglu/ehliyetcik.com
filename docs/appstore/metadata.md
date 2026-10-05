@@ -55,6 +55,11 @@ Ehliyetçik is an interactive study tool, not a book: it turns the North Cyprus 
 - Optional daily reminder (Settings, off by default): a local notification scheduled on the device at a time the user picks. Permission is requested only when the user turns it on. Nothing is sent anywhere.
 - Exam mode: see the question, reveal the answer, grade yourself (Bildim / Bilemedim), see the score, then retry only the wrong answers.
 - No data collection, no ads, no analytics, no network requests.
+- Purpose and audience: adults preparing for the North Cyprus (KKTC) driving licence theory exam. The printed booklet is hard to study from, so the app makes it spoken flashcards and practice.
+- Setup: no login, account, demo credentials or sample files. Choose Signs (İşaretler) or Rules (Kurallar), tap Start. Star = favorites, speaker icon = sound menu, gear = Settings (learning style, optional reminder, About).
+- External services: none. No backend, accounts, payments, analytics, ads or AI. Audio is pre-generated offline with Piper TTS and bundled. Only platform features used: iOS local notifications (optional) and on-device speech (fallback). Privacy/support pages are static GitHub Pages links opened in Safari from About.
+- Regional differences: content is specific to KKTC traffic rules and is in Turkish. Features and behavior are identical in every region.
+- Third-party material: [KULLANICI DOLDURACAK: booklet publisher, where and when obtained, public link, any written permission].
 
 Unofficial study aid. Content source: the publicly distributed KKTC driving-course booklet (KKTC Sürücü Kursu Müfredatı), used as public educational material. The app is not affiliated with any government agency and says so on the About screen, the store description and the support pages. Users are told to check the relevant authority for current, official information.
 

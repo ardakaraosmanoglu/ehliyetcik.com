@@ -4,7 +4,7 @@ Done in the repo:
 - [x] Bundle ID `com.ehliyetcik.app`, version 1.0.0 (build 6), iPhone only, portrait only
 - [x] `ITSAppUsesNonExemptEncryption = false`, `UIRequiredDeviceCapabilities = arm64`
 - [x] App-level `ios/App/App/PrivacyInfo.xcprivacy` (no tracking, no collected data, no required-reason APIs); Capacitor 8 ships its own empty manifest too
-- [x] Bundled Piper audio for every question (`public/audio`, 311 mp3)
+- [x] Bundled Piper audio for every question (`public/audio`, 524 mp3)
 - [x] Icon, 6.9" screenshots (1320×2868, no alpha, retaken 2026-10-04 for build 6: home with Kurallar counts, coach card with remaining time, exam, exam answer, settings with Günlük hatırlatma, sound menu), plus 6.5" copies at 1284×2778 in `docs/appstore/6.5/`, metadata (`docs/appstore/metadata.md`), privacy/support pages (`site/`)
 
 In Xcode (after `make ios`):
